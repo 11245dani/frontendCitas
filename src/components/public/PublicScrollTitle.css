@@ -1,0 +1,17 @@
+.public-scroll-title .scroll-float-text {
+  font-family: 'Fraunces', serif !important;
+}
+
+.public-scroll-title--section .scroll-float-text {
+  font-size: clamp(1.75rem, 4vw, 2.75rem) !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  text-align: left !important;
+}
+
+.public-scroll-title--hero .scroll-float-text {
+  font-size: clamp(2.5rem, 9vw, 5rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.1 !important;
+  text-align: center !important;
+}

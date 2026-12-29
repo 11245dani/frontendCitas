@@ -1,0 +1,15 @@
+.public-nav .staggered-menu-header {
+  padding: 1.25em 1.5em;
+}
+
+.public-nav .sm-toggle {
+  background: rgba(20, 22, 26, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 0.55em 1.1em;
+  border-radius: 999px;
+}
+
+.public-nav .sm-logo-img {
+  border-radius: 6px;
+}
